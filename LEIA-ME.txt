@@ -1,0 +1,4 @@
+Coloque aqui as capturas de tela das 20 etapas.
+Use os nomes etapa-01.png, etapa-02.png, ... etapa-20.png.
+O README.md já aponta para esses nomes.
+Você pode usar JPG também, mas nesse caso atualize a extensão no README.md.
